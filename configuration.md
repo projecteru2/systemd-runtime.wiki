@@ -24,8 +24,8 @@
 #containerd
 ```yaml
 version = 2
-root = "/var/lib/eru/containerd"
-state = "/run/eru/containerd"
+root = "/var/lib/eru/containerd/root"
+state = "/var/lib/eru/containerd/status"
 plugin_dir = ""
 disabled_plugins = []
 required_plugins = []
